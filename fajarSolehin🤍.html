@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<!-- saved from url=(0032)http://127.0.0.1:5500/fajar.html -->
+<html lang="id"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>fajarSolehin🤍</title>
+
+  <style>
+    :root {
+      --bg:#0f172a; /* navy gelap */
+      --card:#1e293b; 
+      --accent:#fbbf24; /* gold */
+      --text:#e2e8f0;
+      --muted:#94a3b8;
+    }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body {
+      font-family: 'Segoe UI', Roboto, sans-serif;
+      background: radial-gradient(circle at 20% 20%, #1e293b, var(--bg));
+      color: var(--text);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      height:100vh;
+      padding:20px;
+    }
+    .card {
+      background: var(--card);
+      border-radius: 20px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.5);
+      padding: 32px;
+      max-width: 720px;
+      width:100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align:center;
+    }
+    .photo {
+      width:150px;
+      height:150px;
+      border-radius: 50%;
+      overflow:hidden;
+      border:3px solid var(--accent);
+      margin-bottom:20px;
+    }
+    .photo img {
+      width:100%;
+      height:100%;
+      object-fit:cover;
+    }
+    h1 {
+      font-size: 28px;
+      margin-bottom: 12px;
+      color: var(--accent);
+      letter-spacing:1px;
+    }
+    p {
+      font-size: 16px;
+      color: var(--muted);
+      margin-bottom: 20px;
+      line-height:1.6;
+    }
+    .btn {
+      background: transparent;
+      border:2px solid var(--accent);
+      color: var(--accent);
+      padding: 10px 18px;
+      border-radius: 12px;
+      font-size: 15px;
+      font-weight:600;
+      cursor:pointer;
+      transition: all 0.3s ease;
+    }
+    .btn:hover {
+      background: var(--accent);
+      color: var(--bg);
+    }
+    .message {
+      margin-top:20px;
+      padding:16px;
+      background:#0f172a;
+      border-radius:12px;
+      border:1px solid rgba(255,255,255,0.1);
+      min-height:60px;
+    }
+
+    /* Efek bintang */
+    .stars {
+      position:fixed;
+      top:0; left:0;
+      width:100%; height:100%;
+      overflow:hidden;
+      z-index:-1;
+    }
+    .star {
+      position:absolute;
+      width:2px;
+      height:2px;
+      background:var(--accent);
+      border-radius:50%;
+      opacity:0.8;
+      animation: twinkle 2s infinite;
+    }
+    @keyframes twinkle {
+      0%,100% { opacity:0.2; }
+      50% { opacity:1; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="stars" id="stars"><div class="star" style="top: 8.51018%; left: 77.7547%; animation-duration: 4.17891s;"></div><div class="star" style="top: 10.2006%; left: 29.9254%; animation-duration: 2.60291s;"></div><div class="star" style="top: 96.1415%; left: 42.7512%; animation-duration: 2.57678s;"></div><div class="star" style="top: 20.3006%; left: 38.9888%; animation-duration: 4.09783s;"></div><div class="star" style="top: 27.0614%; left: 26.2132%; animation-duration: 2.6149s;"></div><div class="star" style="top: 47.9143%; left: 52.0262%; animation-duration: 3.19916s;"></div><div class="star" style="top: 44.3552%; left: 64.7846%; animation-duration: 2.71246s;"></div><div class="star" style="top: 36.5947%; left: 25.6759%; animation-duration: 4.65579s;"></div><div class="star" style="top: 48.5033%; left: 85.8282%; animation-duration: 4.52866s;"></div><div class="star" style="top: 35.3099%; left: 90.6653%; animation-duration: 4.73952s;"></div><div class="star" style="top: 15.0231%; left: 70.7392%; animation-duration: 4.21399s;"></div><div class="star" style="top: 52.26%; left: 12.1833%; animation-duration: 2.42624s;"></div><div class="star" style="top: 25.0989%; left: 30.4593%; animation-duration: 4.04836s;"></div><div class="star" style="top: 41.9879%; left: 12.6769%; animation-duration: 4.32784s;"></div><div class="star" style="top: 4.40637%; left: 68.607%; animation-duration: 2.51722s;"></div><div class="star" style="top: 13.6442%; left: 5.52493%; animation-duration: 2.55173s;"></div><div class="star" style="top: 81.4806%; left: 1.00913%; animation-duration: 3.38206s;"></div><div class="star" style="top: 91.5823%; left: 94.2981%; animation-duration: 3.02777s;"></div><div class="star" style="top: 64.7981%; left: 4.01705%; animation-duration: 4.97597s;"></div><div class="star" style="top: 94.9341%; left: 33.7595%; animation-duration: 2.44789s;"></div><div class="star" style="top: 27.7569%; left: 59.3229%; animation-duration: 4.88972s;"></div><div class="star" style="top: 19.4164%; left: 69.4079%; animation-duration: 3.20413s;"></div><div class="star" style="top: 82.8074%; left: 86.8549%; animation-duration: 4.81247s;"></div><div class="star" style="top: 67.9992%; left: 86.7923%; animation-duration: 4.38763s;"></div><div class="star" style="top: 62.3367%; left: 9.13823%; animation-duration: 3.49121s;"></div><div class="star" style="top: 22.0924%; left: 76.9387%; animation-duration: 2.38616s;"></div><div class="star" style="top: 51.1815%; left: 67.5891%; animation-duration: 2.61262s;"></div><div class="star" style="top: 56.3301%; left: 82.963%; animation-duration: 4.0553s;"></div><div class="star" style="top: 43.2246%; left: 27.7117%; animation-duration: 2.59019s;"></div><div class="star" style="top: 57.8411%; left: 28.195%; animation-duration: 4.74659s;"></div><div class="star" style="top: 87.4445%; left: 64.1229%; animation-duration: 2.86403s;"></div><div class="star" style="top: 33.6637%; left: 32.6265%; animation-duration: 2.92605s;"></div><div class="star" style="top: 51.9494%; left: 98.6635%; animation-duration: 4.45057s;"></div><div class="star" style="top: 1.02284%; left: 55.0505%; animation-duration: 2.92327s;"></div><div class="star" style="top: 91.4263%; left: 62.1303%; animation-duration: 2.21884s;"></div><div class="star" style="top: 46.7289%; left: 35.2506%; animation-duration: 2.8135s;"></div><div class="star" style="top: 14.0144%; left: 86.6909%; animation-duration: 2.48614s;"></div><div class="star" style="top: 55.1021%; left: 1.5771%; animation-duration: 2.15928s;"></div><div class="star" style="top: 32.3247%; left: 79.5258%; animation-duration: 4.97835s;"></div><div class="star" style="top: 22.7077%; left: 23.2685%; animation-duration: 3.23308s;"></div><div class="star" style="top: 2.80081%; left: 72.4802%; animation-duration: 4.80991s;"></div><div class="star" style="top: 2.9956%; left: 24.0359%; animation-duration: 2.75998s;"></div><div class="star" style="top: 62.3402%; left: 10.789%; animation-duration: 3.87431s;"></div><div class="star" style="top: 42.3172%; left: 84.7884%; animation-duration: 3.98789s;"></div><div class="star" style="top: 15.1412%; left: 81.0158%; animation-duration: 3.68189s;"></div><div class="star" style="top: 11.0832%; left: 51.8633%; animation-duration: 3.87595s;"></div><div class="star" style="top: 53.5354%; left: 90.5038%; animation-duration: 4.40297s;"></div><div class="star" style="top: 15.2472%; left: 28.1038%; animation-duration: 4.91109s;"></div><div class="star" style="top: 42.6242%; left: 20.5341%; animation-duration: 4.81385s;"></div><div class="star" style="top: 12.1291%; left: 32.6335%; animation-duration: 3.64895s;"></div><div class="star" style="top: 86.9993%; left: 12.3269%; animation-duration: 4.47297s;"></div><div class="star" style="top: 97.6875%; left: 93.2796%; animation-duration: 2.12795s;"></div><div class="star" style="top: 65.8585%; left: 66.2564%; animation-duration: 2.49699s;"></div><div class="star" style="top: 7.52377%; left: 3.05262%; animation-duration: 3.74156s;"></div><div class="star" style="top: 24.7783%; left: 99.2941%; animation-duration: 3.04898s;"></div><div class="star" style="top: 60.6769%; left: 43.6404%; animation-duration: 4.8859s;"></div><div class="star" style="top: 37.7435%; left: 65.9475%; animation-duration: 2.57995s;"></div><div class="star" style="top: 29.4975%; left: 78.8753%; animation-duration: 2.84356s;"></div><div class="star" style="top: 60.5547%; left: 22.7235%; animation-duration: 3.16795s;"></div><div class="star" style="top: 37.9269%; left: 51.7557%; animation-duration: 3.98473s;"></div><div class="star" style="top: 72.8481%; left: 36.5879%; animation-duration: 4.30141s;"></div><div class="star" style="top: 42.72%; left: 56.3402%; animation-duration: 2.01095s;"></div><div class="star" style="top: 4.6631%; left: 55.5532%; animation-duration: 4.33952s;"></div><div class="star" style="top: 38.9521%; left: 90.3098%; animation-duration: 3.45294s;"></div><div class="star" style="top: 81.9098%; left: 25.8884%; animation-duration: 4.51846s;"></div><div class="star" style="top: 9.34755%; left: 30.3343%; animation-duration: 3.55504s;"></div><div class="star" style="top: 84.915%; left: 32.6538%; animation-duration: 2.56436s;"></div><div class="star" style="top: 59.674%; left: 58.7057%; animation-duration: 3.15978s;"></div><div class="star" style="top: 40.8751%; left: 10.7071%; animation-duration: 3.9598s;"></div><div class="star" style="top: 17.0304%; left: 91.9349%; animation-duration: 3.27158s;"></div></div>
+
+  <div class="card">
+    <div class="photo">
+      <!-- ganti src dengan foto kamu/doi -->
+      <img src="./fajarSolehin🤍_files/Gambar WhatsApp 2025-09-09 pukul 16.28.35_bed66314.jpg">
+    </div>
+    <h1>halooo !!! </h1>
+    <p>
+      camat siang cayangg, 
+      Semoga halaman kecil ini bikin kamu senyum hari ini.
+    </p>
+    <button class="btn" id="btn">Buka Pesan</button>
+    <div class="message" id="messageBox">
+      Klik tombol di atas untuk lihat pesan spesial ✨
+    </div>
+  </div>
+
+  <script>
+    const btn = document.getElementById('btn');
+    const msgBox = document.getElementById('messageBox');
+    const messages = [
+      "Semangatt sayang kulyeahhhnyaaa.",
+      "Terimakasih selalu mengusahakan akuuu.",
+      "Terus berusaha jadi yang terbaik buat dirimu sndri yaa.",
+      "Jadilah versi terbaik menurut kamu.",
+      "i love you so much."
+    ];
+    btn.addEventListener('click', ()=>{
+      msgBox.textContent = messages[Math.floor(Math.random()*messages.length)];
+    });
+
+    // generate bintang random
+    const stars = document.getElementById('stars');
+    for(let i=0;i<70;i++){
+      const star = document.createElement('div');
+      star.className = 'star';
+      star.style.top = Math.random()*100+'%';
+      star.style.left = Math.random()*100+'%';
+      star.style.animationDuration = (2+Math.random()*3)+'s';
+      stars.appendChild(star);
+    }
+  </script>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+</body></html>
